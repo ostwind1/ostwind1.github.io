@@ -1,14 +1,14 @@
 ---
 title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
-draft: true
+draft: false
 description: ""
 tags:
  - ""
 categories:
  - ""
 comments: true
-image: 
+image: "/img/cover-01.jpg"
 math: 
 license: 
 build:
